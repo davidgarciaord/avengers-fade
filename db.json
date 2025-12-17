@@ -1,0 +1,126 @@
+{
+  "bookings": [
+    {
+      "id": "0838",
+      "name": "David",
+      "phone": "123456789",
+      "serviceId": "cut",
+      "date": "2025-02-13",
+      "time": "13:10"
+    },
+    {
+      "id": "6014",
+      "name": "Hola",
+      "phone": "123456789",
+      "serviceId": "cut",
+      "date": "2026-12-10",
+      "time": "10:30"
+    },
+    {
+      "id": "e494",
+      "name": "Jesus",
+      "phone": "123456789",
+      "barberId": "1",
+      "serviceIds": [
+        "beard",
+        "cut"
+      ],
+      "date": "2025-12-17",
+      "time": "12:00",
+      "createdAt": "2025-12-17T10:46:45.447Z"
+    },
+    {
+      "id": "5531",
+      "name": "Marcos",
+      "phone": "123456789",
+      "barberId": 2,
+      "serviceId": "beard",
+      "date": "2025-12-17",
+      "time": "12:30",
+      "createdAt": "2025-12-17T11:25:25.132Z"
+    },
+    {
+      "id": "f836",
+      "name": "Andres",
+      "phone": "123456789",
+      "barberId": "1",
+      "serviceId": "cut",
+      "date": "2025-12-18",
+      "time": "10:30",
+      "createdAt": "2025-12-17T12:11:36.853Z"
+    },
+    {
+      "id": "06b4",
+      "name": "Mario",
+      "phone": "123412341",
+      "barberId": "1",
+      "serviceId": "beard",
+      "date": "2025-12-18",
+      "time": "13:00",
+      "createdAt": "2025-12-17T12:18:44.890Z"
+    },
+    {
+      "id": "77f5",
+      "name": "Luis",
+      "phone": "12121234",
+      "barberId": "1",
+      "serviceId": "combo",
+      "date": "2025-12-17",
+      "time": "16:30",
+      "createdAt": "2025-12-17T13:23:42.045Z"
+    },
+    {
+      "id": "dcea",
+      "name": "Andres",
+      "phone": "123456789",
+      "barberId": "1",
+      "serviceId": "beard",
+      "date": "2025-12-18",
+      "time": "12:00",
+      "createdAt": "2025-12-17T15:44:01.503Z"
+    }
+  ],
+  "barbers": [
+    {
+      "id": "1",
+      "name": "Ivan Fade",
+      "role": "Especialista en degradados",
+      "image": "/barbers/BarberoIvan.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Jorge Blade",
+      "role": "Barba y perfilados",
+      "image": "/barbers/BarberoJorge.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Mario Style",
+      "role": "Cortes modernos",
+      "image": "/barbers/BarberoMario.jpg"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "56bb",
+      "bookingId": 6014,
+      "rating": 5,
+      "comment": "Perfecto",
+      "createdAt": "2025-12-17T10:37:35.148Z"
+    },
+    {
+      "id": "cea9",
+      "bookingId": "77f5",
+      "rating": 5,
+      "comment": "Bien",
+      "createdAt": "2025-12-17T13:37:31.180Z"
+    },
+    {
+      "id": "8b38",
+      "bookingId": "dcea",
+      "rating": 4,
+      "comment": "sd",
+      "createdAt": "2025-12-17T15:44:11.872Z"
+    }
+  ]
+}

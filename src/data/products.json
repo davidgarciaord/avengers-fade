@@ -1,0 +1,6 @@
+[
+  { "id": "tee", "name": "Camiseta negra", "price": 15, "img": "/products/Camiseta.jpg", "tag": "Solo en tienda" },
+  { "id": "soap", "name": "Jabón líquido", "price": 21, "img": "/products/JabonLiquido.png", "tag": "Solo en tienda" },
+  { "id": "balm", "name": "Bálsamo para barba", "price": 19, "img": "/products/Balsamo.png", "tag": "Solo en tienda" },
+  { "id": "oil", "name": "Aceite para barba", "price": 21, "img": "/products/Aceite.jpg", "tag": "Solo en tienda" }
+]

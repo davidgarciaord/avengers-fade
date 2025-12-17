@@ -1,0 +1,8 @@
+.loaderWrap{ display:flex; gap:10px; align-items:center; color:var(--muted); }
+.loader{
+  width:18px; height:18px; border-radius:999px;
+  border:2px solid rgba(255,255,255,.18);
+  border-top-color: var(--gold);
+  animation: spin .9s linear infinite;
+}
+@keyframes spin{ to{ transform:rotate(360deg);} }

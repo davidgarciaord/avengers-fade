@@ -1,0 +1,8 @@
+[
+  { "id": "cut", "name": "Corte clásico", "price": 14, "desc": "Acabado limpio con asesoramiento." },
+  { "id": "fade", "name": "Fade / Degradado", "price": 16, "desc": "Degradado preciso y moderno." },
+  { "id": "beard", "name": "Arreglo de barba", "price": 10, "desc": "Perfilado y definición." },
+  { "id": "combo", "name": "Corte + Barba", "price": 22, "desc": "Pack completo." },
+  { "id": "highlights", "name": "Mechas", "price": 25, "desc": "Toque de color con estilo." },
+  { "id": "wash", "name": "Lavado + peinado", "price": 6, "desc": "Acabado final premium." }
+]

@@ -1,0 +1,35 @@
+.shell{ min-height:100vh; display:flex; flex-direction:column; }
+.header{
+  position:sticky; top:0; z-index:10;
+  backdrop-filter: blur(10px);
+  background: rgba(11,13,16,.55);
+  border-bottom: 1px solid var(--line);
+}
+.headerInner{ display:flex; gap:18px; align-items:center; justify-content:space-between; padding:14px 0; }
+.brand{ display:flex; gap:12px; align-items:center; }
+.logo{
+  width:42px; height:42px; border-radius:14px;
+  display:grid; place-items:center; font-weight:900;
+  background: rgba(214,177,94,.12);
+  border:1px solid rgba(214,177,94,.25);
+  color: var(--gold);
+}
+.brandTitle{ font-weight:900; letter-spacing:.4px; }
+.brandSub{ font-size:12px; color:var(--muted); margin-top:2px; }
+
+.nav{ display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-end; }
+.navLink{
+  padding:8px 10px; border-radius:12px;
+  border:1px solid transparent;
+  color: var(--muted);
+}
+.navLink:hover{ background: rgba(255,255,255,.03); color: var(--text); }
+.navLink.active{
+  color: var(--text);
+  border-color: rgba(214,177,94,.25);
+  background: rgba(214,177,94,.10);
+}
+.main{ flex:1; padding: 18px 0 34px; }
+.footer{ border-top:1px solid var(--line); padding:16px 0; color:var(--muted); }
+.footerInner{ display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+.footerMuted{ opacity:.9; }
